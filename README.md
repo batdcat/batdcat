@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hola, soy Ramiro 👋
 
-<!--
-**batdcat/batdcat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy un **Programador Web y Emprendedor Amateur** enfocado en construir herramientas reales. Mi filosofía es simple: **Construimos con lo que promocionamos.**
 
-Here are some ideas to get you started:
+🚀 **Lo que estoy construyendo (El Ecosistema):**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1.  **[TimeFinanceHub](https://timefinancehub.com)**: Mi carta de presentación y centro de operaciones financieras.
+2.  **[SyntaxSanctuary](https://syntaxsanctuary.com)**: Donde la lógica encuentra su refugio. Zona de desarrollo y filtrado técnico.
+3.  **Batdcat**: (Próximamente) La comunidad definitiva donde aterrizan los proyectos maduros.
+
+🛠 **Tech Stack:**
+* **Backend:** PHP (Moderno), Composer.
+* **Frontend:** HTML5, CSS3, JS (AJAX).
+* **Database:** MySQL.
+* **OS:** Linux (Zorin OS).
+
+📈 **Estado actual:**
+Actualmente desarrollando paquetes open-source para Packagist y creando arquitecturas robustas.
+
+---
+*Si ves código aquí, es porque lo uso en producción.*
